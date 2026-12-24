@@ -61,16 +61,25 @@ I am a graduate developer with a 9.05 CGPA who enjoys turning real requirements 
 
 ## Tech stack
 
-<p align="center"><img src="https://skillicons.dev/icons?i=react,js,html,css,python,fastapi,firebase,git,github,vite,vercel&perline=11" /></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,react,vite,fastapi,firebase,git,github,vercel&perline=11" alt="Technology icons" />
+</p>
 
-**Web:** React · JavaScript · HTML · CSS · Responsive UI/UX · Vite  
-**Backend:** Python · FastAPI · Firebase · REST APIs  
-**AI/ML:** AutoML · AutoGluon · AutoFeat · NLP · Sentiment Analysis  
+**Languages:** Python · JavaScript · HTML5 · CSS3
+
+**Frontend:** React · Vite · Responsive Web Design · UI/UX
+
+**Backend:** FastAPI · REST APIs · Firebase
+
+**AI & ML:** Machine Learning · AutoML · AutoGluon · AutoFeat · NLP · Sentiment Analysis · Data Preprocessing · Model Deployment
+
+**Development:** Full-Stack Development · Web Automation · Git · GitHub · GitHub Actions
+
 **Deployment:** Vercel · Firebase Hosting · Hugging Face Spaces
-
 <div align="center">
   <img width="100%" height="60" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer" alt="" />
 </div>
+
 
 
 
