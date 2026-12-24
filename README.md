@@ -81,6 +81,10 @@ I am a graduate developer with a 9.05 CGPA who enjoys turning real requirements 
 
 <hr>
 
+## GitHub metrics
+
+![GitHub metrics](./github-metrics.svg)
+
 ## Languages
 
 ![Language distribution across owned repositories](./assets/languages.svg)
