@@ -57,52 +57,38 @@ I am a graduate developer with a 9.05 CGPA who enjoys turning real requirements 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://lonewollff-data-alchemy.hf.space/"><img src="./assets/Data-Alchemy.svg" alt="Data Alchemy" width="100%" /></a><br />
-      <a href="https://github.com/alone-wollfffff/Data-Alchemy">Source code</a> · <a href="https://lonewollff-data-alchemy.hf.space/">Live demo</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://lonewollff-deploy-alchemy.hf.space/"><img src="./assets/Deploy-Alchemy.svg" alt="Deploy Alchemy" width="100%" /></a><br />
-      <a href="https://github.com/alone-wollfffff/Deploy-Alchemy">Source code</a> · <a href="https://lonewollff-deploy-alchemy.hf.space/">Live demo</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://lonewollff-review-intelligence.hf.space/"><img src="./assets/Review-Intelligence.svg" alt="Review Intelligence" width="100%" /></a><br />
-      <a href="https://github.com/alone-wollfffff/Review-Intelligence">Source code</a> · <a href="https://lonewollff-review-intelligence.hf.space/">Live demo</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://direct-veggie.web.app/"><img src="./assets/direct_veggie.svg" alt="Direct Veggie" width="100%" /></a><br />
-      <a href="https://github.com/alone-wollfffff/direct_veggie">Source code</a> · <a href="https://direct-veggie.web.app/">Live demo</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <a href="https://www.freezingmoments.co.in/"><img src="./assets/freezingmoments.svg" alt="Freezing Moments" width="100%" /></a><br />
       <a href="https://github.com/alone-wollfffff/freezingmoments">Source code</a> · <a href="https://www.freezingmoments.co.in/">Live demo</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://www.varpeom.site"><img src="./assets/portfolio.svg" alt="Portfolio" width="100%" /></a><br />
+      <a href="https://www.varpeom.site"><img src="./assets/portfolio.svg" alt="Personal Portfolio" width="100%" /></a><br />
       <a href="https://github.com/alone-wollfffff/portfolio">Source code</a> · <a href="https://www.varpeom.site">Live demo</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://for-you-delta-six.vercel.app/"><img src="./assets/for-you.svg" alt="For You" width="100%" /></a><br />
-      <a href="https://github.com/alone-wollfffff/for-you">Source code</a> · <a href="https://for-you-delta-six.vercel.app/">Live demo</a>
+      <a href="https://direct-veggie.web.app/"><img src="./assets/direct_veggie.svg" alt="Direct Veggie" width="100%" /></a><br />
+      <a href="https://github.com/alone-wollfffff/direct_veggie">Source code</a> · <a href="https://direct-veggie.web.app/">Live demo</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/alone-wollfffff/oci-provisioner"><img src="./assets/oci-provisioner.svg" alt="OCI Provisioner" width="100%" /></a><br />
-      <a href="https://github.com/alone-wollfffff/oci-provisioner">Source code</a>
+      <a href="https://lonewollff-data-alchemy.hf.space/"><img src="./assets/Data-Alchemy.svg" alt="Data Alchemy" width="100%" /></a><br />
+      <a href="https://github.com/alone-wollfffff/Data-Alchemy">Source code</a> · <a href="https://lonewollff-data-alchemy.hf.space/">Live demo</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/alone-wollfffff/Spent-Well"><img src="./assets/Spent-Well.svg" alt="Spent Well" width="100%" /></a><br />
-      <a href="https://github.com/alone-wollfffff/Spent-Well">Source code</a>
+      <a href="https://lonewollff-deploy-alchemy.hf.space/"><img src="./assets/Deploy-Alchemy.svg" alt="Deploy Alchemy" width="100%" /></a><br />
+      <a href="https://github.com/alone-wollfffff/Deploy-Alchemy">Source code</a> · <a href="https://lonewollff-deploy-alchemy.hf.space/">Live demo</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/alone-wollfffff/GOT-Personality-Matcher"><img src="./assets/GOT-Personality-Matcher.svg" alt="GOT Personality Matcher" width="100%" /></a><br />
-      <a href="https://github.com/alone-wollfffff/GOT-Personality-Matcher">Source code</a>
+      <a href="https://lonewollff-review-intelligence.hf.space/"><img src="./assets/Review-Intelligence.svg" alt="Review Intelligence" width="100%" /></a><br />
+      <a href="https://github.com/alone-wollfffff/Review-Intelligence">Source code</a> · <a href="https://lonewollff-review-intelligence.hf.space/">Live demo</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://shreyaadas.vercel.app/"><img src="./assets/for-you.svg" alt="For You" width="100%" /></a><br />
+      <a href="https://github.com/alone-wollfffff/for-you">Source code</a> · <a href="https://shreyaadas.vercel.app/">Live demo</a>
     </td>
   </tr>
 </table>
