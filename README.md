@@ -19,6 +19,9 @@ role: AI Engineer & Web Developer
 education: "Bachelor's degree | 9.05 CGPA"
 focus: [Web Development, Software Engineering, Machine Learning]
 portfolio: https://www.varpeom.site
+technical_background: ["Python", "JavaScript", "HTML5", "CSS3", "React.js", "Vite", "FastAPI", "Firebase", "REST APIs", "Git", "GitHub", "Machine Learning", "Deep Learning", "NLP", "AutoML", "AutoGluon", "AutoFeat", "Sentiment Analysis", "Data Preprocessing", "Model Deployment", "Web Automation", "Full-Stack Development", "Responsive Web Design", "Vercel", "Hugging Face Spaces"]
+currently_learning: ["LLMs and AI Agents", "System Design", "Cloud Architecture", "Advanced Data Structures and Algorithms"]
+hobbies: ["Workout", "Competitive Gaming", "Problem Solving", "Building Side Projects", "Exploring AI Technologies"]
 ```
 
 [![Generate Snake](https://github.com/alone-wollfffff/alone-wollfffff/actions/workflows/snakegenerator.yml/badge.svg)](https://github.com/alone-wollfffff/alone-wollfffff/actions/workflows/snakegenerator.yml)
@@ -79,6 +82,7 @@ I am a graduate developer with a 9.05 CGPA who enjoys turning real requirements 
 <div align="center">
   <img width="100%" height="60" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer" alt="" />
 </div>
+
 
 
 
