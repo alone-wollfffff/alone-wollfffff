@@ -5,7 +5,6 @@
 <p align="center">
   <a href="https://www.varpeom.site"><img src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/varpeom"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/alone-wollfffff"><img src="https://img.shields.io/badge/GitHub-alone--wollfffff-181717?logo=github" alt="GitHub" /></a>
 </p>
 
 <p align="center">
@@ -83,6 +82,7 @@ I am a graduate developer with a 9.05 CGPA who enjoys turning real requirements 
 <div align="center">
   <img width="100%" height="60" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer" alt="" />
 </div>
+
 
 
 
