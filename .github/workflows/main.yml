@@ -18,7 +18,7 @@ jobs:
           python3 scripts/update_languages.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/language-card.svg
+          git add assets/language-card-v2.svg
           if ! git diff --cached --quiet; then
             git commit -m "Update language statistics"
             git push
