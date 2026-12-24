@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 150" role="img" aria-label="Data Alchemy">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#18152b"/><stop offset="1" stop-color="#101827"/></linearGradient><linearGradient id="accent"><stop stop-color="#8b5cf6"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient></defs>
+<rect x="1" y="1" width="438" height="148" rx="12" fill="url(#bg)" stroke="#8b5cf6" stroke-opacity=".65"/>
+<path d="M12 2h416" stroke="url(#accent)" stroke-width="3"/>
+<rect x="17" y="34" width="68" height="68" rx="15" fill="#8b5cf6" fill-opacity=".15" stroke="#8b5cf6" stroke-opacity=".65"/>
+<g transform="translate(19 36)" stroke="#8b5cf6" stroke-width="2.8" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M16 17c0-8 32-8 32 0v27c0 8-32 8-32 0z M16 17c0 8 32 8 32 0 M16 30c0 8 32 8 32 0"/></g>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="100" y="51" font-size="22" font-weight="700" fill="#f8fafc">Data Alchemy</text>
+<text x="100" y="78" font-size="16" fill="#8b5cf6">No-code ML training</text>
+<text x="100" y="103" font-size="13" fill="#cbd5e1">CSV / Excel to model packages</text></g>
+<path d="M18 126h404" stroke="#334155"/><circle cx="25" cy="137" r="3" fill="#8b5cf6"/>
+</svg>

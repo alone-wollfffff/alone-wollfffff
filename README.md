@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="800" src="https://github.com/HyunCafe/HyunCafe/raw/main/assests/loficity.gif" alt="Lo-fi city animation" />
+  <img width="900" src="./assets/header.svg" alt="Om Balaji Varpe — AI Engineer and Full-Stack Developer" />
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=nord" alt="Developer quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;pause=1200&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=AI+Engineer%3BFull-Stack+Developer%3BMachine+Learning+Developer%3BBuilding+AI-powered+applications" alt="AI Engineer, Full-Stack Developer, Machine Learning Developer" />
 </p>
 
 ```yaml
@@ -52,40 +52,70 @@ I am a graduate developer with a 9.05 CGPA who enjoys turning real requirements 
 - Focused on clean interfaces, reliable functionality, and production deployment
 - Open to remote software, web, AI engineering, and freelance opportunities
 
-## Featured work
+## Featured projects
 
-| Project | Description |
-| --- | --- |
-| [Freezing Moments](https://www.freezingmoments.co.in/) | Photography and filmmaking studio website with galleries and enquiry flow. |
-| [Direct Veggie](https://direct-veggie.web.app/) | Client ordering application with customer ordering and admin operations. |
-| [Data Alchemy](https://lonewollff-data-alchemy.hf.space/) | No-code workflow that turns CSV/Excel data into trained model packages. |
-| [Deploy Alchemy](https://lonewollff-deploy-alchemy.hf.space/) | Converts trained model packages into usable web APIs. |
-| [Review Intelligence](https://lonewollff-review-intelligence.hf.space/) | Review sentiment and feedback analytics platform. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://lonewollff-data-alchemy.hf.space/"><img src="./assets/Data-Alchemy.svg" alt="Data Alchemy" width="100%" /></a><br />
+      <a href="https://github.com/alone-wollfffff/Data-Alchemy">Source code</a> · <a href="https://lonewollff-data-alchemy.hf.space/">Live demo</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://lonewollff-deploy-alchemy.hf.space/"><img src="./assets/Deploy-Alchemy.svg" alt="Deploy Alchemy" width="100%" /></a><br />
+      <a href="https://github.com/alone-wollfffff/Deploy-Alchemy">Source code</a> · <a href="https://lonewollff-deploy-alchemy.hf.space/">Live demo</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://lonewollff-review-intelligence.hf.space/"><img src="./assets/Review-Intelligence.svg" alt="Review Intelligence" width="100%" /></a><br />
+      <a href="https://github.com/alone-wollfffff/Review-Intelligence">Source code</a> · <a href="https://lonewollff-review-intelligence.hf.space/">Live demo</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://direct-veggie.web.app/"><img src="./assets/direct_veggie.svg" alt="Direct Veggie" width="100%" /></a><br />
+      <a href="https://github.com/alone-wollfffff/direct_veggie">Source code</a> · <a href="https://direct-veggie.web.app/">Live demo</a>
+    </td>
+  </tr>
+</table>
+
+Also featured · [Freezing Moments](https://www.freezingmoments.co.in/) — photography and filmmaking studio website.
 
 ## Tech stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,react,vite,fastapi,firebase,git,github,vercel&perline=11" alt="Technology icons" />
+### Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,html,css,react,vite&perline=10" alt="JavaScript, HTML, CSS, React, Vite" />
 </p>
 
-**Languages:** Python · JavaScript · HTML5 · CSS3
+JavaScript · HTML5 · CSS3 · React · Vite · Responsive UI/UX
 
-**Frontend:** React · Vite · Responsive Web Design · UI/UX
+### Backend & APIs
 
-**Backend:** FastAPI · REST APIs · Firebase
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,firebase&perline=10" alt="Python, FastAPI, Firebase" />
+</p>
 
-**AI & ML:** Machine Learning · AutoML · AutoGluon · AutoFeat · NLP · Sentiment Analysis · Data Preprocessing · Model Deployment
+Python · FastAPI · Firebase · REST APIs
 
-**Development:** Full-Stack Development · Web Automation · Git · GitHub · GitHub Actions
+### AI & Machine Learning
 
-**Deployment:** Vercel · Firebase Hosting · Hugging Face Spaces
+<p>
+  <img src="https://img.shields.io/badge/AutoML-6d28d9?style=for-the-badge" alt="AutoML" />
+  <img src="https://img.shields.io/badge/NLP-4f46e5?style=for-the-badge" alt="NLP" />
+  <img src="https://img.shields.io/badge/AutoGluon-7c3aed?style=for-the-badge" alt="AutoGluon" />
+  <img src="https://img.shields.io/badge/AutoFeat-4338ca?style=for-the-badge" alt="AutoFeat" />
+</p>
+
+Machine Learning · Deep Learning · Sentiment Analysis · Data Preprocessing · Model Deployment
+
+### Tools & Deployment
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel&perline=10" alt="Git, GitHub, GitHub Actions, Vercel" />
+</p>
+
+Git · GitHub Actions · Vercel · Firebase Hosting · Hugging Face Spaces
+
 <div align="center">
   <img width="100%" height="60" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer" alt="" />
 </div>
-
-
-
-
-
-
-
