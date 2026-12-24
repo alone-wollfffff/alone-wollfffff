@@ -81,9 +81,9 @@ I am a graduate developer with a 9.05 CGPA who enjoys turning real requirements 
 
 <hr>
 
-## GitHub metrics
+## Languages
 
-![GitHub metrics](https://raw.githubusercontent.com/alone-wollfffff/alone-wollfffff/master/github-metrics.svg)
+![Language distribution across owned repositories](./assets/languages.svg)
 
 <!-- Coding time is populated by the WakaTime workflow when configured. -->
 

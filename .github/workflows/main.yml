@@ -1,4 +1,4 @@
-name: GitHub Metrics
+name: Update language statistics
 on:
   workflow_dispatch:
   schedule:
@@ -6,13 +6,23 @@ on:
 permissions:
   contents: write
 jobs:
-  metrics:
+  languages:
     runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.LANGUAGES_TOKEN }}
     steps:
-      - uses: lowlighter/metrics@latest
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          filename: github-metrics.svg
-          user: alone-wollfffff
-          base: header, activity, community, repositories, metadata
-          plugin_languages: yes
+      - uses: actions/checkout@v4
+      - name: Generate and publish language summary
+        if: env.GH_TOKEN != ''
+        run: |
+          python3 scripts/update_languages.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/languages.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Update language statistics"
+            git push
+          fi
+      - name: Explain missing token
+        if: env.GH_TOKEN == ''
+        run: echo "Configure LANGUAGES_TOKEN to refresh statistics across all repositories."
