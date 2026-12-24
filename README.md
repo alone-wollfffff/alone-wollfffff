@@ -81,10 +81,6 @@ I am a graduate developer with a 9.05 CGPA who enjoys turning real requirements 
 
 <hr>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=alone-wollfffff&column=6" alt="GitHub trophies" />
-</p>
-
 ## GitHub metrics
 
 ![GitHub metrics](https://raw.githubusercontent.com/alone-wollfffff/alone-wollfffff/master/github-metrics.svg)
