@@ -28,21 +28,6 @@ hobbies: ["Workout", "Competitive Gaming", "Problem Solving", "Building Side Pro
 
 ![Contribution snake](https://raw.githubusercontent.com/alone-wollfffff/alone-wollfffff/output/github-snake-dark.svg)
 
-<hr>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=alone-wollfffff&column=6" alt="GitHub trophies" />
-</p>
-
-## GitHub metrics
-
-![GitHub metrics](https://raw.githubusercontent.com/alone-wollfffff/alone-wollfffff/master/github-metrics.svg)
-
-<!-- Coding time is populated by the WakaTime workflow when configured. -->
-
-<!--START_SECTION:WAKA-->
-<!--END_SECTION:WAKA-->
-
 ## About me
 
 I am a graduate developer with a 9.05 CGPA who enjoys turning real requirements into polished, deployable products. My work spans responsive client websites, full-stack web applications, e-commerce platforms, REST APIs, and no-code machine-learning workflows.
@@ -92,6 +77,22 @@ I am a graduate developer with a 9.05 CGPA who enjoys turning real requirements 
     </td>
   </tr>
 </table>
+
+
+<hr>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=alone-wollfffff&column=6" alt="GitHub trophies" />
+</p>
+
+## GitHub metrics
+
+![GitHub metrics](https://raw.githubusercontent.com/alone-wollfffff/alone-wollfffff/master/github-metrics.svg)
+
+<!-- Coding time is populated by the WakaTime workflow when configured. -->
+
+<!--START_SECTION:WAKA-->
+<!--END_SECTION:WAKA-->
 
 ## Tech stack
 
