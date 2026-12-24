@@ -1,9 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 150" role="img" aria-label="For You">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 180" role="img" aria-label="For You project card">
 <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#18152b"/><stop offset="1" stop-color="#101827"/></linearGradient></defs>
-<rect x="1" y="1" width="438" height="148" rx="12" fill="url(#bg)" stroke="#db2777" stroke-opacity=".65"/>
+<rect x="1" y="1" width="438" height="178" rx="12" fill="url(#bg)" stroke="#db2777" stroke-opacity=".65"/>
 <path d="M12 2h416" stroke="#db2777" stroke-width="3"/>
 <rect x="17" y="34" width="68" height="68" rx="15" fill="#db2777" fill-opacity=".15" stroke="#db2777" stroke-opacity=".65"/>
 <g transform="translate(19 36)" stroke="#db2777" stroke-width="2.8" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M32 51L12 31C0 15 22 6 32 21 42 6 64 15 52 31z"/></g>
-<g font-family="Segoe UI,Arial,sans-serif"><text x="100" y="51" font-size="21" font-weight="700" fill="#f8fafc">For You</text><text x="100" y="78" font-size="16" fill="#db2777">Personal web experience</text><text x="100" y="103" font-size="13" fill="#cbd5e1">Interactive website</text></g>
-<path d="M18 126h404" stroke="#334155"/><circle cx="25" cy="137" r="3" fill="#db2777"/>
-</svg>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="100" y="56" font-size="22" font-weight="700" fill="#f8fafc">For You</text>
+<text x="100" y="83" font-size="15" fill="#cbd5e1">Personal interactive website</text>
+<rect x="18" y="120" width="91" height="24" rx="6" fill="#db2777" fill-opacity=".16" stroke="#db2777" stroke-opacity=".55"/><text x="28" y="136" font-size="12" fill="#e2e8f0">JavaScript</text><rect x="116" y="120" width="48" height="24" rx="6" fill="#db2777" fill-opacity=".16" stroke="#db2777" stroke-opacity=".55"/><text x="126" y="136" font-size="12" fill="#e2e8f0">HTML</text><rect x="171" y="120" width="41" height="24" rx="6" fill="#db2777" fill-opacity=".16" stroke="#db2777" stroke-opacity=".55"/><text x="181" y="136" font-size="12" fill="#e2e8f0">CSS</text>
+<path d="M18 153h404" stroke="#334155"/>
+<circle cx="25" cy="166" r="4" fill="#db2777"/>
+<text x="36" y="170" font-size="12" fill="#cbd5e1">Demo linked</text>
+</g></svg>
