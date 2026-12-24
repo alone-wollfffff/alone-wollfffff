@@ -78,7 +78,6 @@ I am a graduate developer with a 9.05 CGPA who enjoys turning real requirements 
   </tr>
 </table>
 
-
 <hr>
 
 ## GitHub metrics
@@ -88,11 +87,6 @@ I am a graduate developer with a 9.05 CGPA who enjoys turning real requirements 
 ## Languages
 
 <img width="480" src="./assets/languages.svg" alt="Language distribution across owned repositories" />
-
-<!-- Coding time is populated by the WakaTime workflow when configured. -->
-
-<!--START_SECTION:WAKA-->
-<!--END_SECTION:WAKA-->
 
 ## Tech stack
 
