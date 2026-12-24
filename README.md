@@ -87,7 +87,7 @@ I am a graduate developer with a 9.05 CGPA who enjoys turning real requirements 
 
 ## Languages
 
-![Language distribution across owned repositories](./assets/languages.svg)
+<img width="480" src="./assets/languages.svg" alt="Language distribution across owned repositories" />
 
 <!-- Coding time is populated by the WakaTime workflow when configured. -->
 
