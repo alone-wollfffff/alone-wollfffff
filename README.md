@@ -86,7 +86,7 @@ I am a graduate developer with a 9.05 CGPA who enjoys turning real requirements 
 
 ## Languages
 
-<img width="600" src="./assets/languages.svg" alt="Language distribution across owned repositories" />
+<img width="600" src="./assets/language-card.svg" alt="Language distribution across owned repositories" />
 
 ## Tech stack
 

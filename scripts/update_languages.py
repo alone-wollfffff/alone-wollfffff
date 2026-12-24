@@ -37,7 +37,7 @@ if len(ranked) > 8:
     ranked = ranked[:8] + [("Other", sum(v for _, v in ranked[8:]))]
 height = 96 + math.ceil(len(ranked) / 2) * 27
 parts = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 {height}" role="img" aria-label="Language distribution across owned repositories">',
-         f'<rect x="1" y="1" width="638" height="{height-2}" rx="12" fill="#151426" stroke="#6045a0"/>',
+         f'<rect x="2" y="2" width="636" height="{height-4}" rx="13" fill="#19172b" stroke="#8055d6" stroke-width="2"/>',
          '<g font-family="Segoe UI,Arial,sans-serif">',
          '<text x="22" y="32" fill="#f1eaff" font-size="18" font-weight="700">Most used languages</text>',
          '<text x="22" y="52" fill="#a5a0bd" font-size="11">All owned repositories Â· share of code bytes</text>',
@@ -53,5 +53,5 @@ for i, (name, size) in enumerate(ranked):
     y = 102 + (i // 2) * 27
     parts.append(f'<circle cx="{x+5}" cy="{y-4}" r="5" fill="{COLORS[i]}"/><text x="{x+17}" y="{y}" font-size="12" fill="#e2e8f0">{escape(name)} Â· {size/total*100:.1f}%</text>')
 parts.append('</g></svg>')
-Path("assets/languages.svg").write_text("".join(parts), encoding="utf-8")
+Path("assets/language-card.svg").write_text("".join(parts), encoding="utf-8")
 print("Generated aggregate language graphic.")
