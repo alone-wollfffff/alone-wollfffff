@@ -1,30 +1,44 @@
 <p align="center">
-  <img width="800px" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:7c3aed&height=180&section=header&text=Om%20Balaji%20Varpe&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
+  <img width="800" src="https://github.com/HyunCafe/HyunCafe/raw/main/assests/loficity.gif" alt="Lo-fi city animation" />
 </p>
 
 <p align="center">
-  <a href="https://www.varpeom.site"><img src="https://img.shields.io/badge/Portfolio-varpeom.site-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="mailto:lonewollffff@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.varpeom.site"><img src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/alone-wollfffff"><img src="https://img.shields.io/badge/GitHub-alone--wollfffff-181717?logo=github" alt="GitHub" /></a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=700&lines=AI+Engineer+%26+Web+Developer;Building+client+websites+and+software+solutions;From+datasets+to+deployable+ML+APIs" alt="Typing introduction" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=nord" alt="Developer quote" />
 </p>
 
 ```yaml
 name: Om Balaji Varpe
+github: alone-wollfffff
 located_in: India
-education: Bachelor's degree | 9.05 CGPA
 role: AI Engineer & Web Developer
+education: "Bachelor's degree | 9.05 CGPA"
 focus: [Web Development, Software Engineering, Machine Learning]
-currently_building: Client websites, full-stack applications, and no-code ML platforms
 portfolio: https://www.varpeom.site
-available_for: Remote roles, freelance projects, and technical collaboration
 ```
 
+[![Generate Snake](https://github.com/alone-wollfffff/alone-wollfffff/actions/workflows/snakegenerator.yml/badge.svg)](https://github.com/alone-wollfffff/alone-wollfffff/actions/workflows/snakegenerator.yml)
+
+![Contribution snake](https://raw.githubusercontent.com/alone-wollfffff/alone-wollfffff/output/github-snake-dark.svg)
+
+<hr>
+
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=alone-wollfffff&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1" />
+  <img src="https://github-profile-trophy.vercel.app/?username=alone-wollfffff&column=6" alt="GitHub trophies" />
 </p>
+
+## GitHub metrics
+
+![GitHub metrics](https://raw.githubusercontent.com/alone-wollfffff/alone-wollfffff/master/github-metrics.svg)
+
+<!-- Coding time is populated by the WakaTime workflow when configured. -->
+
+<!--START_SECTION:WAKA-->
+<!--END_SECTION:WAKA-->
 
 ## About me
 
@@ -54,17 +68,9 @@ I am a graduate developer with a 9.05 CGPA who enjoys turning real requirements 
 **AI/ML:** AutoML · AutoGluon · AutoFeat · NLP · Sentiment Analysis  
 **Deployment:** Vercel · Firebase Hosting · Hugging Face Spaces
 
-## GitHub activity
+<div align="center">
+  <img width="100%" height="60" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer" alt="" />
+</div>
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=alone-wollfffff&show_icons=true&theme=transparent&hide_border=true&title_color=7c3aed&icon_color=7c3aed&text_color=94a3b8" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alone-wollfffff&layout=compact&theme=transparent&hide_border=true&title_color=7c3aed&text_color=94a3b8" />
-</p>
 
-<p align="center"><img src="https://streak-stats.demolab.com?user=alone-wollfffff&theme=transparent&hide_border=true&ring=7c3aed&fire=7c3aed&currStreakLabel=7c3aed" /></p>
 
-## Let's connect
-
-If you are building a website, web application, software product, or practical AI workflow, feel free to connect.
-
-<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:1e293b,100:0f172a&height=90&section=footer" /></p>
