@@ -39,8 +39,8 @@ height = 96 + math.ceil(len(ranked) / 2) * 27
 parts = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 {height}" role="img" aria-label="Language distribution across owned repositories">',
          f'<rect x="1" y="1" width="638" height="{height-2}" rx="12" fill="#151426" stroke="#6045a0"/>',
          '<g font-family="Segoe UI,Arial,sans-serif">',
-         '<text x="22" y="32" fill="#f1eaff" font-size="21" font-weight="700">Most used languages</text>',
-         '<text x="22" y="52" fill="#a5a0bd" font-size="12">All owned repositories · share of code bytes</text>',
+         '<text x="22" y="32" fill="#f1eaff" font-size="18" font-weight="700">Most used languages</text>',
+         '<text x="22" y="52" fill="#a5a0bd" font-size="11">All owned repositories · share of code bytes</text>',
          f'<defs><clipPath id="bar"><rect x="22" y="66" width="596" height="12" rx="6"/></clipPath></defs><g clip-path="url(#bar)">']
 x = 22.0
 for i, (name, size) in enumerate(ranked):
@@ -51,7 +51,7 @@ parts.append('</g>')
 for i, (name, size) in enumerate(ranked):
     x = 22 + (i % 2) * 300
     y = 102 + (i // 2) * 27
-    parts.append(f'<circle cx="{x+5}" cy="{y-4}" r="5" fill="{COLORS[i]}"/><text x="{x+17}" y="{y}" font-size="14" fill="#e2e8f0">{escape(name)} · {size/total*100:.1f}%</text>')
+    parts.append(f'<circle cx="{x+5}" cy="{y-4}" r="5" fill="{COLORS[i]}"/><text x="{x+17}" y="{y}" font-size="12" fill="#e2e8f0">{escape(name)} · {size/total*100:.1f}%</text>')
 parts.append('</g></svg>')
 Path("assets/languages.svg").write_text("".join(parts), encoding="utf-8")
 print("Generated aggregate language graphic.")
