@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="900" src="./assets/header.svg" alt="Om Balaji Varpe — AI Engineer and Full-Stack Developer" />
+  <img width="800" src="https://github.com/HyunCafe/HyunCafe/raw/main/assests/loficity.gif" alt="Lo-fi city animation" />
 </p>
 
 <p align="center">
@@ -75,9 +75,37 @@ I am a graduate developer with a 9.05 CGPA who enjoys turning real requirements 
       <a href="https://github.com/alone-wollfffff/direct_veggie">Source code</a> · <a href="https://direct-veggie.web.app/">Live demo</a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.freezingmoments.co.in/"><img src="./assets/freezingmoments.svg" alt="Freezing Moments" width="100%" /></a><br />
+      <a href="https://github.com/alone-wollfffff/freezingmoments">Source code</a> · <a href="https://www.freezingmoments.co.in/">Live demo</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.varpeom.site"><img src="./assets/portfolio.svg" alt="Portfolio" width="100%" /></a><br />
+      <a href="https://github.com/alone-wollfffff/portfolio">Source code</a> · <a href="https://www.varpeom.site">Live demo</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://for-you-delta-six.vercel.app/"><img src="./assets/for-you.svg" alt="For You" width="100%" /></a><br />
+      <a href="https://github.com/alone-wollfffff/for-you">Source code</a> · <a href="https://for-you-delta-six.vercel.app/">Live demo</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/alone-wollfffff/oci-provisioner"><img src="./assets/oci-provisioner.svg" alt="OCI Provisioner" width="100%" /></a><br />
+      <a href="https://github.com/alone-wollfffff/oci-provisioner">Source code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/alone-wollfffff/Spent-Well"><img src="./assets/Spent-Well.svg" alt="Spent Well" width="100%" /></a><br />
+      <a href="https://github.com/alone-wollfffff/Spent-Well">Source code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/alone-wollfffff/GOT-Personality-Matcher"><img src="./assets/GOT-Personality-Matcher.svg" alt="GOT Personality Matcher" width="100%" /></a><br />
+      <a href="https://github.com/alone-wollfffff/GOT-Personality-Matcher">Source code</a>
+    </td>
+  </tr>
 </table>
-
-Also featured · [Freezing Moments](https://www.freezingmoments.co.in/) — photography and filmmaking studio website.
 
 ## Tech stack
 
